@@ -1,0 +1,7 @@
+[build-system]
+requires = ["setuptools"]
+[project]
+name = "nametool"
+version = "0.1.0"
+[project.scripts]
+nametool = "nametool.cli:main"
